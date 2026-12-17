@@ -1,28 +1,166 @@
-<h1 align="center">Hi 👋, I'm Manoj Upadhya</h1>
-<h3 align="center">A passionate cloud and DevOps Engineer from India.</h3>
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+# 👋 Hey, I'm Manoj Upadhya
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=manojupadhya11&label=Profile%20views&color=0e75b6&style=flat" alt="manojupadhya11" /> </p>
+### ☁️ Cloud & DevOps Engineer | AWS | Terraform | Kubernetes | Automation
 
-- 🔭 I’m currently working on [Cloud and DevOps Projects](https://github.com/manojupadhya11?tab=repositories)
-
-- 🌱 I’m exploring Cloud-DevSecOps and AI**
-
-- 👨‍💻 All of my projects are available at [https://github.com/manojupadhya11](https://github.com/manojupadhya11)
-
-- 💬 Ask me about **DevOps Tools**
-
-- 📫 How to reach me **manojupadhya11@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-
-<p align="left">
-<a href="https://www.linkedin.com/in/manoj-upadhya-4109351b2/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/manoj-upadhya-4109351b2/" height="30" width="40" /></a>
-<a href="https://instagram.com/manu_s_upadhya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="manu_s_upadhya" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Cloud+Infrastructure;Automating+with+Terraform;Containerizing+with+Docker+%26+Kubernetes;Exploring+DevSecOps+%26+AI" alt="Typing SVG"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
- <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/manojupadhya11">
+    <img src="https://komarev.com/ghpvc/?username=manojupadhya11&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+  </a>
+  <a href="https://github.com/manojupadhya11?tab=followers">
+    <img src="https://img.shields.io/github/followers/manojupadhya11?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
+  </a>
+</p>
 
+---
 
+## 🚀 About Me
+
+<img align="right" width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Coding animation"/>
+
+I'm a Cloud and DevOps professional from India passionate about designing cloud infrastructure, automating operations, and building reliable systems.
+
+- ☁️ Working with **AWS Cloud and Infrastructure as Code**
+- 🏗️ Building infrastructure using **Terraform and OpenTofu**
+- 🐳 Containerization with **Docker and Kubernetes**
+- 🔄 Exploring CI/CD with **Jenkins and Git**
+- 📊 Building observability solutions with **Prometheus, Grafana and Loki**
+- 🔐 Exploring **Cloud DevSecOps and AI/GenAI**
+- 💡 Interested in **Platform Engineering, SRE and Cloud Automation**
+
+📌 **Explore my work:** [GitHub Repositories](https://github.com/manojupadhya11?tab=repositories)
+
+📫 **Email:** manojupadhya11@gmail.com
+
+---
+
+## 🧰 My Technology Stack
+
+### ☁️ Cloud & Infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible" alt="Cloud and Infrastructure tools"/>
+</p>
+
+### ⚙️ DevOps & CI/CD
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,jenkins,git,github,linux,bash" alt="DevOps tools"/>
+</p>
+
+### ☸️ Containers & Orchestration
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kubernetes,helm" alt="Container tools"/>
+</p>
+
+### 📈 Monitoring & Observability
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Monitoring tools"/>
+</p>
+
+**Also exploring:** Loki, Alertmanager, Jaeger and Splunk.
+
+### 💻 Programming & Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,bash,mysql,postgres,mongodb,postman" alt="Programming and database tools"/>
+</p>
+
+**Additional experience:** SQL Server, REST APIs and HTML.
+
+---
+
+## 🏗️ Projects & Hands-on Labs
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ AWS Infrastructure Automation
+
+- EC2 and VPC infrastructure
+- IAM and security configurations
+- Terraform resource provisioning
+- S3 and cloud infrastructure management
+
+</td>
+<td width="50%" valign="top">
+
+### ☸️ Kubernetes & EKS
+
+- EKS cluster deployment
+- Kubernetes workloads and services
+- Helm-based application deployments
+- Autoscaling and workload management
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Observability Stack
+
+- Prometheus and Grafana
+- Loki and LogQL
+- Alertmanager configuration
+- Jaeger distributed tracing
+
+</td>
+<td width="50%" valign="top">
+
+### 🔄 Build & Deployment Automation
+
+- Jenkins build automation
+- Docker and Docker Compose
+- Git version control
+- Ansible automation exercises
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/manojupadhya11?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=manojupadhya11&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manojupadhya11&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=manojupadhya11&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/manoj-upadhya-4109351b2/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:manojupadhya11@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://instagram.com/manu_s_upadhya">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
+
+<p align="center">
+  ### 💭 "Automate everything. Monitor everything. Improve continuously."
+  <br/>
+  **Thanks for visiting my profile! ⭐**
+</p>
