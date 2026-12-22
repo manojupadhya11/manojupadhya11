@@ -10,9 +10,6 @@
   <a href="https://github.com/manojupadhya11">
     <img src="https://komarev.com/ghpvc/?username=manojupadhya11&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views"/>
   </a>
-  <a href="https://github.com/manojupadhya11?tab=followers">
-    <img src="https://img.shields.io/github/followers/manojupadhya11?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
-  </a>
 </p>
 
 ---
